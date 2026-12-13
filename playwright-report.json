@@ -1,0 +1,76 @@
+{
+  "stats": {
+    "expected": 1,
+    "unexpected": 10,
+    "skipped": 0,
+    "flaky": 0,
+    "duration": 10720
+  },
+  "tests": [
+    {
+      "title": "article sayısı doğru mu?",
+      "status": "failed",
+      "duration": 708
+    },
+    {
+      "title": "her article içinde gerekli elementler bulunuyor mu?",
+      "status": "failed",
+      "duration": 610
+    },
+    {
+      "title": "article başlık ve tarihleri doğru render ediliyor mu?",
+      "status": "failed",
+      "duration": 664
+    },
+    {
+      "title": "expandButton tıklanınca ilgili article'a isOpen classı ekleniyor mu?",
+      "status": "timedOut",
+      "duration": 2017
+    },
+    {
+      "title": "bir article'da isOpen classı varken expandButton'a tıklanınca isOpen classı kaldırılıyor mu?",
+      "status": "timedOut",
+      "duration": 2015
+    },
+    {
+      "title": "expandButton textContent olarak '+' içeriyor mu?",
+      "status": "failed",
+      "duration": 583
+    },
+    {
+      "title": "menu oluşturulmuş ve header içinde bulunuyor mu?",
+      "status": "failed",
+      "duration": 670
+    },
+    {
+      "title": "menu içinde ul ve doğru sayıda li var mı?",
+      "status": "failed",
+      "duration": 671
+    },
+    {
+      "title": "li içerikleri menuElemanlari ile eşleşiyor mu?",
+      "status": "failed",
+      "duration": 677
+    },
+    {
+      "title": "menu-button'a tıklanınca isOpen classı ekleniyor mu?",
+      "status": "failed",
+      "duration": 724
+    },
+    {
+      "title": "menu-button'a tekrar tıklanınca isOpen classı kaldırılıyor mu?",
+      "status": "failed",
+      "duration": 715
+    },
+    {
+      "title": "ilk açılışta menu isOpen classı içermiyor olmalı",
+      "status": "failed",
+      "duration": 662
+    },
+    {
+      "title": "index.html içeriği değişmemiş olmalı",
+      "status": "passed",
+      "duration": 5
+    }
+  ]
+}
