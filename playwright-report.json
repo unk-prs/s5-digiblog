@@ -1,31 +1,31 @@
 {
   "stats": {
-    "expected": 1,
-    "unexpected": 10,
+    "expected": 7,
+    "unexpected": 4,
     "skipped": 0,
     "flaky": 0,
-    "duration": 10720
+    "duration": 9788
   },
   "tests": [
     {
       "title": "article sayısı doğru mu?",
       "status": "failed",
-      "duration": 708
+      "duration": 663
     },
     {
       "title": "her article içinde gerekli elementler bulunuyor mu?",
       "status": "failed",
-      "duration": 610
+      "duration": 576
     },
     {
       "title": "article başlık ve tarihleri doğru render ediliyor mu?",
       "status": "failed",
-      "duration": 664
+      "duration": 648
     },
     {
       "title": "expandButton tıklanınca ilgili article'a isOpen classı ekleniyor mu?",
       "status": "timedOut",
-      "duration": 2017
+      "duration": 2014
     },
     {
       "title": "bir article'da isOpen classı varken expandButton'a tıklanınca isOpen classı kaldırılıyor mu?",
@@ -35,42 +35,42 @@
     {
       "title": "expandButton textContent olarak '+' içeriyor mu?",
       "status": "failed",
-      "duration": 583
+      "duration": 564
     },
     {
       "title": "menu oluşturulmuş ve header içinde bulunuyor mu?",
-      "status": "failed",
-      "duration": 670
+      "status": "passed",
+      "duration": 568
     },
     {
       "title": "menu içinde ul ve doğru sayıda li var mı?",
-      "status": "failed",
-      "duration": 671
+      "status": "passed",
+      "duration": 537
     },
     {
       "title": "li içerikleri menuElemanlari ile eşleşiyor mu?",
-      "status": "failed",
-      "duration": 677
+      "status": "passed",
+      "duration": 539
     },
     {
       "title": "menu-button'a tıklanınca isOpen classı ekleniyor mu?",
-      "status": "failed",
-      "duration": 724
+      "status": "passed",
+      "duration": 560
     },
     {
       "title": "menu-button'a tekrar tıklanınca isOpen classı kaldırılıyor mu?",
-      "status": "failed",
-      "duration": 715
+      "status": "passed",
+      "duration": 590
     },
     {
       "title": "ilk açılışta menu isOpen classı içermiyor olmalı",
-      "status": "failed",
-      "duration": 662
+      "status": "passed",
+      "duration": 514
     },
     {
       "title": "index.html içeriği değişmemiş olmalı",
       "status": "passed",
-      "duration": 5
+      "duration": 1
     }
   ]
 }

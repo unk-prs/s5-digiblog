@@ -30,13 +30,21 @@ Not 2: MenuBuilder fonksiyonunda oluşturduklarınızı return etmeyi unutmayın
 */
 function MenuBuilder(menuElemanlari) {
   const menuDiv = document.createElement("div");
-  const menuLi = document.createElement("li");
+  const menuUl = document.createElement("ul");
   menuDiv.classList.add("menu");
   menuElemanlari.forEach(eleman => {
-    const menuUl = document.createElement("ul");
-    menuUl.textContent = eleman;
-    menuLi.appendChild(menuUl);
+    const menuLi = document.createElement("li");
+    menuLi.textContent = eleman;
+    menuUl.appendChild(menuLi);
   });
-  menuDiv.appendChild(menuLi);
+  menuDiv.appendChild(menuUl);
   return menuDiv;
 }
+
+const menu = MenuBuilder(menuElemanlari);
+const header = document.querySelector(".header");
+header.appendChild(menu);
+const menuButton = document.querySelector(".menu-button");
+menuButton.addEventListener("click", () => {
+  menu.classList.toggle("isOpen");
+});
