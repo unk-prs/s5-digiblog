@@ -28,3 +28,15 @@ MenuBuilder fonksiyonu ve resouces.js dosyasından gelen menuElemanlari arrayini
 Not 1: İlk 3 adım MenuBuilder içinde yapılmalı.
 Not 2: MenuBuilder fonksiyonunda oluşturduklarınızı return etmeyi unutmayın.
 */
+function MenuBuilder(menuElemanlari) {
+  const menuDiv = document.createElement("div");
+  const menuLi = document.createElement("li");
+  menuDiv.classList.add("menu");
+  menuElemanlari.forEach(eleman => {
+    const menuUl = document.createElement("ul");
+    menuUl.textContent = eleman;
+    menuLi.appendChild(menuUl);
+  });
+  menuDiv.appendChild(menuLi);
+  return menuDiv;
+}
