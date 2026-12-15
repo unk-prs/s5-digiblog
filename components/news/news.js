@@ -37,3 +37,39 @@ newsData'nın her bir elemanını NewsBuilder ile kullanmak için bir döngü ya
 Not 1: İlk 2 adım NewsBuilder içinde yapılmalı.
 Not 2: NewsBuilder fonksiyonunda oluşturduklarınızı return etmeyi unutmayın.
 */
+
+function NewsBuilder(newsData) {
+  const article = document.createElement("div");
+  article.classList.add("article");
+  const h2Baslik = document.createElement("h2");
+  h2Baslik.textContent = newsData.baslik;
+  article.appendChild(h2Baslik);
+  const dateP = document.createElement("p");
+  dateP.classList.add("date");
+  dateP.textContent = newsData.tarih;
+  article.appendChild(dateP);
+  const paragraf1 = document.createElement("p");
+  const paragraf2 = document.createElement("p");
+  const paragraf3 = document.createElement("p");
+  paragraf1.textContent = newsData.ilkParagraf;
+  article.appendChild(paragraf1);
+  paragraf2.textContent = newsData.ikinciParagraf;
+  article.appendChild(paragraf2);
+  paragraf3.textContent = newsData.ucuncuParagraf;
+  article.appendChild(paragraf3);
+  const expandButton = document.createElement("button");
+  expandButton.classList.add("expandButton");
+  expandButton.textContent = "+";
+  article.appendChild(expandButton);
+  expandButton.addEventListener("click", () => {
+    article.classList.toggle("isOpen");
+  });
+  return article;
+}
+
+const articleList = document.querySelector(".articleList");
+
+newsData.forEach((newData) => {
+  const article = NewsBuilder(newData);
+  articleList.appendChild(article);
+});

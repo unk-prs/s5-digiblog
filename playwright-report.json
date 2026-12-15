@@ -1,71 +1,71 @@
 {
   "stats": {
-    "expected": 7,
-    "unexpected": 4,
+    "expected": 13,
+    "unexpected": 0,
     "skipped": 0,
     "flaky": 0,
-    "duration": 9788
+    "duration": 7153
   },
   "tests": [
     {
       "title": "article sayısı doğru mu?",
-      "status": "failed",
-      "duration": 663
+      "status": "passed",
+      "duration": 764
     },
     {
       "title": "her article içinde gerekli elementler bulunuyor mu?",
-      "status": "failed",
-      "duration": 576
+      "status": "passed",
+      "duration": 605
     },
     {
       "title": "article başlık ve tarihleri doğru render ediliyor mu?",
-      "status": "failed",
-      "duration": 648
+      "status": "passed",
+      "duration": 562
     },
     {
       "title": "expandButton tıklanınca ilgili article'a isOpen classı ekleniyor mu?",
-      "status": "timedOut",
-      "duration": 2014
+      "status": "passed",
+      "duration": 593
     },
     {
       "title": "bir article'da isOpen classı varken expandButton'a tıklanınca isOpen classı kaldırılıyor mu?",
-      "status": "timedOut",
-      "duration": 2015
+      "status": "passed",
+      "duration": 625
     },
     {
       "title": "expandButton textContent olarak '+' içeriyor mu?",
-      "status": "failed",
-      "duration": 564
+      "status": "passed",
+      "duration": 566
     },
     {
       "title": "menu oluşturulmuş ve header içinde bulunuyor mu?",
       "status": "passed",
-      "duration": 568
+      "duration": 545
     },
     {
       "title": "menu içinde ul ve doğru sayıda li var mı?",
       "status": "passed",
-      "duration": 537
+      "duration": 553
     },
     {
       "title": "li içerikleri menuElemanlari ile eşleşiyor mu?",
       "status": "passed",
-      "duration": 539
+      "duration": 575
     },
     {
       "title": "menu-button'a tıklanınca isOpen classı ekleniyor mu?",
       "status": "passed",
-      "duration": 560
+      "duration": 577
     },
     {
       "title": "menu-button'a tekrar tıklanınca isOpen classı kaldırılıyor mu?",
       "status": "passed",
-      "duration": 590
+      "duration": 625
     },
     {
       "title": "ilk açılışta menu isOpen classı içermiyor olmalı",
       "status": "passed",
-      "duration": 514
+      "duration": 563
     },
     {
       "title": "index.html içeriği değişmemiş olmalı",
